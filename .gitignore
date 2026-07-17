@@ -1,1 +1,15 @@
 .DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+.vs/
+*.iml
+
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.apk
+*.class
